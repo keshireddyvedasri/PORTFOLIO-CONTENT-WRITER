@@ -86,7 +86,7 @@ export const experienceBrief = [
     badge: "Recent Writing Video",
     summary: "My recent personal writing and spoken piece on rejections—navigating creative vulnerability, perseverance, and trusting your authentic voice.",
     image: "/images/rejections_thumbnail.png",
-    videoUrl: "/videos/rejections_writing.mp4",
+    videoUrl: "/videos/voice over script.mp4",
     videoThumbnail: "/images/rejections_thumbnail.png",
     responsibilities: [
       "Original spoken-word writing & video narrative voiced by Keshireddy Veda Sri",
