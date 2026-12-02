@@ -194,7 +194,7 @@ About The Script & Campaign:
     categoryKey: "content-writing",
     badge: "Recent Video Writing (2026)",
     image: "/images/rejections_thumbnail.png",
-    videoUrl: "/videos/rejections_writing.mp4",
+    videoUrl: "/videos/voice over script.mp4",
     videoThumbnail: "/images/rejections_thumbnail.png",
     hasVideo: true,
     previewExcerpt: `Recent writing about rejections: exploring the quiet strength of vulnerability, holding space for setbacks, and learning that rejection is just redirection towards truth.`,
